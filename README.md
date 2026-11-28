@@ -151,7 +151,8 @@ Unsupported currency 'JPY'. Available: INR, USD, EUR, GBP
 - Let the user run several conversions without restarting the program
 - Load exchange rates from a file or a live API instead of fixed values
 
-MENTOR DETAILS:
-Name: Mr. Satyaprakash Sethy
-Github: @SATYAPRAKASHSETHY
-Role: Python Mentor/ Technical Guide
+# MENTOR DETAILS:
+
+- Name: Mr. Satyaprakash Sethy
+- Github: @SATYAPRAKASHSETHY
+- Role: Python Mentor/ Technical Guide
